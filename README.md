@@ -38,3 +38,6 @@ First, clone this repository to your local machine:
 ```bash
 git clone https://github.com/aruninf/photo_album_app.git
 cd photo_album_app
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
